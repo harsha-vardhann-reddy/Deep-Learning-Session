@@ -42,6 +42,7 @@ NVIDIA GPU & Tensor Cores (HBM3 / GDDR6X, PCIe Gen5 DMA)
 
 ```
 Week-02/
+├── Week_2_DLAC.ipynb                # Week 02 Triton, TensorRT & VisionPort lab notebook
 ├── ARCHITECTURE.md                  # Comprehensive architectural specification
 ├── docker-compose.yml               # Triton + FastAPI + Prometheus orchestration
 ├── Dockerfile.gateway               # FastAPI production container build
@@ -106,3 +107,11 @@ docker compose up -d
 * **FastAPI Gateway**: `http://localhost:8080/docs`
 * **Triton HTTP Server**: `http://localhost:8000/v2/health/ready`
 * **Prometheus Metrics**: `http://localhost:9090`
+
+---
+
+## Lab Navigation
+
+- **Notebook:** [Week_2_DLAC.ipynb](./Week_2_DLAC.ipynb)
+- **Architecture Specification:** [ARCHITECTURE.md](./ARCHITECTURE.md)
+- **Course Index:** [Back to repository README](../README.md)
